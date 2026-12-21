@@ -1,12 +1,41 @@
-<!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>En construcción</title>
-</head>
-<body>
-  <h1>Página operativa</h1>
-  <p>Próximamente: avances de investigación.</p>
-</body>
-</html>
+<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Tierra en Datos · Bitácora ambiental</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#faf8ef;color:#123d39;font:17px/1.55 system-ui}main,header,footer{width:min(1180px,92%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}header{padding:24px 0}a{color:inherit;text-decoration:none}nav,button,select{font:600 15px system-ui}strong{font:bold 28px Georgia;letter-spacing:-1px}button,select{cursor:pointer;border:1px solid;border-radius:30px;background:transparent;color:inherit;padding:11px 18px}button:hover,select:hover{background:#f7cb78;color:#123d39}a:hover{text-decoration:underline}.hero{isolation:isolate;position:relative;background:#103839;color:white;padding:6%;overflow:hidden;border-radius:6px}.hero svg,.hero:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2}.hero:after{content:"";background:linear-gradient(90deg,#062e30fa, #062e30ae 36%,transparent 78%);z-index:-1}h1,h2,h3{font:normal 42px/1.07 Georgia;margin:18px 0}h1{font-size:clamp(45px,6vw,85px);letter-spacing:-.04em}.hero p{max-width:385px}.hero button{background:#ffda8b;color:#143b37;border:none;margin-top:15px}small{font:bold 12px system-ui;letter-spacing:2px;text-transform:uppercase}.hero small{color:#ffda8b}section{margin:52px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:30px}article,footer{border-top:1px solid #78958a;padding:22px 0}h3{font-size:31px}article small{color:#946039}#datos{background:#dfece4;padding:5%}#mapa{width:100%;background:#bfd7bc}#bars{display:flex;height:180px;align-items:end;gap:4%;margin:30px 0 45px}#bars div{background:#20685e;flex:1;text-align:center;color:white;position:relative;padding-top:3px}span{position:absolute;top:100%;left:0;width:100%;color:#143b37;font-size:14px}dialog{width:min(580px,94%);padding:32px;color:inherit;background:#faf8ef;border:none}dialog::backdrop{background:#062e30aa}circle[data-i]{cursor:pointer;stroke:white;stroke-width:3}circle[data-i]:focus{stroke:black}@media(max-width:650px){.hero:after{background:#052a2c88}.hero{padding:45px 6%}nav{gap:15px}h2{font-size:35px}}
+</style>
+<header><strong>◬ Tierra en Datos</strong><nav><a href="#revista">Revista</a><a href="#diario">Bitácora</a><a href="#datos">Mapa y datos</a></nav></header>
+<main><div class=hero>
+<svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="1200" height="520" fill="#94c7c6"/><circle cx="947" cy="131" r="83" fill="#ffda91"/>
+<path fill="#659b9f" d="M0 320L560 98 735 226 856 143 994 213 1140 95 1200 143V520H0Z"/>
+<path fill="#255766" d="M0 400L540 212 626 238 793 50 853 119 876 112 1040 329 1200 206V520H0Z"/>
+<path fill="#fff8df" d="M626 238L793 50 853 119 876 112 992 265 887 179 910 226 828 155 851 218 784 136 756 189 753 155 682 237 711 179Z"/>
+<path fill="#aed9d9" d="M793 50L779 120 814 184 784 136 731 265 769 247 719 326 882 356 838 303 869 299 812 219 859 251Z"/>
+<path fill="#508795" d="M780 176L769 247 719 326 786 307 813 251 790 264 809 215Z"/>
+<path fill="#35786c" d="M0 210Q480 325 737 329L895 345 1200 232V520H0Z"/>
+<path fill="#9bd3c7" d="M737 329L895 345 781 361 998 385 718 411 931 520H454L673 398 891 385 721 361 812 346Z"/>
+<path fill="#144742" d="M1200 250L1040 339 965 402 842 445 714 520H1200Z"/><g id=trees fill="#0b3333"></g>
+<filter id=n><feTurbulence baseFrequency=".55" numOctaves="3"/></filter><rect width="100%" height="100%" filter="url(#n)" opacity=".15"/></svg>
+<small>Reportaje · Glaciares</small><h1>Donde termina<br>el hielo</h1><p>¿Cómo se mide el movimiento del frente de un glaciar? Una mirada al paisaje desde el mismo punto, año tras año.</p><button onclick="leer(0)">Leer el reportaje ↗</button></div>
+<section id=revista><h2>Lecturas de campo</h2><div class=grid id=fichas></div></section>
+<section id=datos><small>Laboratorio · Datos simulados</small><h2>El valle en números</h2><p>Selecciona un punto del mapa esquemático para comparar la cobertura vegetal en seis años ficticios.</p>
+<div class=grid><svg id=mapa viewBox="0 0 420 240" aria-label="Valle ficticio"><path fill="#94b69a" d="M0 0H348Q250 45 143 49T0 180Z"/><path fill="#779d82" d="M420 42Q280 120 260 174T107 240H420Z"/><path fill="none" stroke="#f7f4d9" stroke-width="2" d="M0 90Q59 12 130 24T243 0M0 130Q29 60 140 59T342 0M420 92Q332 115 295 180T177 240M420 138Q345 156 330 191T261 240"/><path stroke="#38899a" stroke-width="11" fill="none" d="M380 0Q330 80 210 104T62 240"/><g id=puntos></g></svg>
+<div><div class=row><select id=sitio aria-label="Zona del valle"></select><b>Cobertura (%)</b></div><div id=bars></div></div></div></section>
+<footer>Tierra en Datos · Prototipo editorial con textos de ejemplo e ilustración original.</footer></main>
+<dialog id=nota><form method=dialog><button>Cerrar ×</button></form><h2 id=titulo></h2><div id=texto></div></dialog>
+<script>
+const el=id=>document.getElementById(id)
+for(let i=0;i<80;i++){let x=800+i*5,y=510-(x-800)*.48+30*Math.sin(i*8),h=25+i%9*6;el('trees').innerHTML+='<path d="M'+x+' '+y+'l12 -'+h+' 12 '+h+'Z"/>'}
+const posts=[
+['Glaciares','Donde termina el hielo','Imagina dos fotografías de una lengua de hielo. En la primera, el borde toca una roca oscura. En la segunda, una franja de grava separa la roca del hielo. ¿Cuánto cambió la distancia?','Antes de medir, buscaría referencias estables en ambas imágenes. Compararía tomas de la misma época del año para evitar confundir nieve estacional con hielo. Sobre un mapa a escala, trazaría una línea fija y marcaría dónde corta el frente en cada fecha.','La distancia entre las marcas describe el cambio en ese tramo. Para saber cuánto volumen perdió o ganó el glaciar, también necesitaríamos conocer los cambios de espesor en toda su superficie.'],
+['Vegetación','Dos tonos de verde','¿Por qué dos laderas vecinas se ven tan distintas después de la lluvia?','Mi primera hipótesis sería que reciben distintas cantidades de sol. Anotaría la orientación, la pendiente y la hora de la foto. Después volvería en un día nublado para comprobar cuánto del contraste era sombra.'],
+['Suelos','Después de la lluvia','En una misma calle, un charco persiste mientras el jardín de al lado ya parece seco.','Para investigar esa diferencia, elegiría dos superficies de suelo desnudo con pendiente similar. Mediría cuánto tarda en infiltrarse la misma cantidad de agua en áreas iguales y repetiría la prueba en varios puntos. Una observación aislada deja abierta la pregunta de cuánta humedad había antes de empezar.'],
+['Bitácora personal','La ruta de cada mañana','Hoy salí con una pregunta pequeña. ¿Qué cambia en el camino cuando dejo el teléfono en el bolsillo?','Al lado de una parada de autobús vi una hilera de brotes entre las baldosas. Dibujé la esquina en mi libreta y marqué tres grietas. El próximo lunes quiero volver y contar cuántas siguen verdes. Así empieza mi primer registro del barrio.']]
+function leer(i){let [,t,...p]=posts[i];el('titulo').textContent=t;el('texto').innerHTML=p.map(s=>'<p>'+s+'</p>').join('');el('nota').showModal()}
+posts.slice(1).forEach(([s,t,p],i)=>el('fichas').innerHTML+='<article id="entrada'+i+'"><small>'+s+'</small><h3>'+t+'</h3><p>'+p+'</p><button onclick="leer('+(i+1)+')">Seguir leyendo ↗</button></article>')
+el('entrada2').id='diario'
+const zonas=[['Ladera alta',304,50,[23,26,30,29,34,39]],['Valle medio',194,125,[50,56,51,64,68,72]],['Ribera',89,182,[72,78,80,75,83,89]]]
+zonas.forEach(([s,x,y],i)=>{el('sitio').add(new Option(s,i));el('puntos').innerHTML+='<circle data-i="'+i+'" role="button" tabindex="0" aria-label="'+s+'" cx="'+x+'" cy="'+y+'" r="13"><title>'+s+'</title></circle>'})
+function mostrar(i){el('sitio').selectedIndex=+i;document.querySelectorAll('[data-i]').forEach((c,j)=>c.setAttribute('fill',j==i?'#bd5024':'#12423d'));el('bars').innerHTML=zonas[i][3].map((v,j)=>'<div style="height:'+v+'%">'+v+'<span>'+(2020+j)+'</span></div>').join('')}
+document.querySelectorAll('[data-i]').forEach(c=>{c.onclick=()=>mostrar(c.dataset.i);c.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();c.onclick()}}})
+el('sitio').onchange=e=>mostrar(e.target.value);mostrar(1)
+</script></html>
